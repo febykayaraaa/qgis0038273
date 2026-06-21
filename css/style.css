@@ -1,0 +1,50 @@
+/* Reset margin dan padding default browser */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+}
+
+/* Memastikan peta memenuhi layar penuh & responsif di HP/Desktop */
+#map {
+    width: 100%;
+    height: 100vh;
+}
+
+/* Kustomisasi tampilan box pop-up biar lebih rapi dan terbaca */
+.leaflet-popup-content-wrapper {
+    border-radius: 8px;
+    padding: 5px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.4);
+}
+
+.leaflet-popup-content h4 {
+    margin: 0 0 10px 0;
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+    font-size: 14px;
+}
+
+.popup-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.popup-table td {
+    padding: 4px 6px;
+    vertical-align: top;
+}
+
+.popup-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.popup-key {
+    font-weight: bold;
+    color: #555;
+    width: 40%;
+}
